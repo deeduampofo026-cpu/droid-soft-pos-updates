@@ -1,26 +1,17 @@
-# Droid Soft POS — installers and automatic updates
+# Droid Soft POS — automatic updates
 
-This repository holds only the **finished** Droid Soft POS installers and the automatic updates the apps download.
-There is **no source code** here (that is in a separate private repository).
+This repository delivers **automatic updates** to copies of Droid Soft POS that Droid Soft has already installed.
+There is no source code here.
 
-## Download the newest version
+## Want Droid Soft POS?
 
-Open **[Releases → Latest](https://github.com/deeduampofo026-cpu/droid-soft-pos-updates/releases/latest)** and download:
+Droid Soft POS is installed and set up by Droid Soft. **Call 057 660 3898** (Accra, Ghana), or visit
+[deeduampofo026-cpu.github.io](https://deeduampofo026-cpu.github.io/).
 
-| File | For |
-|---|---|
-| `Droid-Soft-POS-Setup-<version>.exe` | Windows 10 and 11 computers |
-| `Droid-Soft-POS-<version>.apk` | Android phones and tablets (Android 8 or newer) |
+## What is in each release
 
-Once installed, the program keeps itself up to date: it checks for updates every few hours when it has internet.
-After the 30-day trial it needs a licence key from Droid Soft.
+- `update.json` — the signed notice the installed apps read: which version, which files, and each file's SHA-256
+  fingerprint. It is signed with Droid Soft's update key; the apps refuse anything not signed with it.
+- The update files the apps download by themselves (small code updates, and full packages when needed).
 
-## What else is in each release
-
-- `update.json` — the signed notice the apps read: which version, which files, and each file's SHA-256 fingerprint.
-  It is signed with Droid Soft's update key; the apps refuse anything not signed with it, and any file whose
-  fingerprint does not match.
-- `Droid-Soft-POS-windows-<version>.update` and `Droid-Soft-POS-android-<version>.update` — small code-only updates
-  (about 1 MB) that the apps use when they can, instead of the full installer.
-
-Releases are made with `npm run release` from the private project; please do not upload or edit files here by hand.
+Releases are made by Droid Soft; please do not upload or edit files here by hand.
