@@ -6,7 +6,7 @@ There is no source code here.
 ## Want Droid Soft POS?
 
 Droid Soft POS is installed and set up by Droid Soft. **Call 057 660 3898** (Accra, Ghana), or visit
-[deeduampofo026-cpu.github.io](https://deeduampofo026-cpu.github.io/).
+[droidsoftpos.github.io](https://droidsoftpos.github.io/).
 
 ## What is in each release
 
